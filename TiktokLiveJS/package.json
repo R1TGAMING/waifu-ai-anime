@@ -1,0 +1,16 @@
+{
+  "name": "tiktoklivejs",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "ipii",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "tiktok-live-connector": "^2.1.0"
+  }
+}

@@ -1,0 +1,12 @@
+.venv
+.env
+__pycache__/
+*.pyc
+node_modules/
+dist/
+speakers.pth
+output.wav
+output.txt
+models/
+speaker.wav
+question.txt
